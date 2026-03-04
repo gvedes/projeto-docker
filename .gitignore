@@ -1,0 +1,10 @@
+# Docker
+.docker/
+
+# Sistema
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Logs
+*.log

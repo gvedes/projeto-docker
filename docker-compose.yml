@@ -1,0 +1,19 @@
+services:
+  site:
+    build: .
+    ports:
+      - "8080:80"
+    depends_on:
+      - banco
+
+  banco:
+    image: postgres:15
+    environment:
+      POSTGRES_USER: lucas
+      POSTGRES_PASSWORD: senha123
+      POSTGRES_DB: meudb
+    volumes:
+      - dados_postgres:/var/lib/postgresql/data
+
+volumes:
+  dados_postgres:
